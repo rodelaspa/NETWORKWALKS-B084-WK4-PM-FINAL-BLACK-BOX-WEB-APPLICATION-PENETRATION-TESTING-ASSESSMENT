@@ -54,7 +54,6 @@ The assessment follows a five-phase penetration testing workflow combining recon
 | **🎓 Program / Batch** | B084 – Networkwalks Cybersecurity Internship |
 | **📅 Assessment / Report Year** | 2026 (Version 1.0 – Final) |
 | **🎯 Target** | `https://medirozahospital.com` (IP: `199.188.201.16`) |
-| **🖥️ Web & App Stack** | LiteSpeed Web Server / WAF, PHP, MySQL |
 | **🐉 Assessment OS** | Kali Linux |
 | **🧰 Tools Used** | `whois`, `dig`, `wafw00f`, `nmap`, `WhatWeb`, `Gobuster`, `Burp Suite`, `curl`, `pdf2john`, `john`, `ExifTool`, Browser |
 
